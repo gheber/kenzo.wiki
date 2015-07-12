@@ -59,6 +59,9 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>RDCT</dt>
   <dd>ReDuCTion.</dd>
 
+  <dt>SMST</dt>
+  <dd>SiMplicial SeT</dd>
+
   <dt>STRT</dt>
   <dd>STRaTegy</dd>
 

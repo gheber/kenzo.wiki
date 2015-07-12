@@ -65,13 +65,22 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>SMGR</dt>
   <dd>SiMplicial GRoup</dd>
 
+  <dt>SMMR</dt>
+  <dd>SiMplicial MoRphism</dd>
+
   <dt>SMST</dt>
   <dd>SiMplicial SeT</dd>
+
+  <dt>SORC</dt>
+  <dd>SOuRCe</dd>
 
   <dt>STRT</dt>
   <dd>STRaTegy</dd>
 
   <dt>TNPR</dt>
   <dd>TeNsorPRoduct</dd>
+
+  <dt>TRGT</dt>
+  <dd>TaRGeT</dd>
 
 </dl>`

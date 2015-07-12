@@ -1,0 +1,38 @@
+This a list of abbreviations used throughout the code in the names of constants, functions, macros, and variable.
+
+`<dl>
+
+  <dt>CFFC</dt>
+  <dd>CoeFFicient</dd>
+
+  <dt>CHCM</dt>
+  <dd>CHain CoMplex</dd>
+
+  <dt>CMBN</dt>
+  <dd>CoMBiNation</dd>
+
+  <dt>CMPR</dt>
+  <dd>CoMPaRison</dd>
+
+  <dt>CMPRF</dt>
+  <dd>CoMPaRison-Function</dd>
+
+  <dt>GNRT</dt>
+  <dd>GeNeRaTor</dd>
+
+  <dt>ICMBN</dt>
+  <dd>Internal-CoMBiNation</dd>
+
+  <dt>INTR</dt>
+  <dd>INTeRnal-</dd>
+
+  <dt>MRPH</dt>
+  <dd>MoRPHism</dd>
+
+  <dt>RDCT</dt>
+  <dd>ReDuCTion.</dd>
+
+  <dt>STRT</dt>
+  <dd>STRaTegy</dd>
+
+</dl>`

@@ -20,6 +20,9 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>CHCM</dt>
   <dd>CHain CoMplex</dd>
 
+  <dt>CHML</dt>
+  <dd>CoHoMoLogy</dd>
+
   <dt>CMBN</dt>
   <dd>CoMBiNation</dd>
 

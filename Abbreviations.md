@@ -1,6 +1,8 @@
 This a list of abbreviations used throughout the code in the names of constants, functions, macros, and variable.
 
 `<dl>
+  <dt>BICN</dt>
+  <dd>BiCoNe</dd>
 
   <dt>CFFC</dt>
   <dd>CoeFFicient</dd>
@@ -17,8 +19,14 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>CMPRF</dt>
   <dd>CoMPaRison-Function</dd>
 
+  <dt>CRPR</dt>
+  <dd>CaRtesian-PRoduct</dd>
+
   <dt>GNRT</dt>
   <dd>GeNeRaTor</dd>
+
+  <dt>HMEQ</dt>
+  <dd>HoMotopy-EQuivalence</dd>
 
   <dt>ICMBN</dt>
   <dd>Internal-CoMBiNation</dd>

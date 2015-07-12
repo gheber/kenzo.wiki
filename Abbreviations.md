@@ -32,6 +32,9 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>CRPR</dt>
   <dd>CaRtesian-PRoduct</dd>
 
+  <dt>DFFR</dt>
+  <dd>DiFFeRential</dd>
+
   <dt>GBAR</dt>
   <dd>Geometrical BAR</dd>
 

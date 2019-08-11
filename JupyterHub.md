@@ -7,5 +7,7 @@ The `notebooks` folder contains the Kenzo handbook Jupyter notebooks and other e
 To launch a vanilla Common Lisp REPL select `New -> SBCL Lisp`:
 ![New](https://github.com/gheber/kenzo/blob/master/misc/New.png)
 
+The result should look like this:
+![SBCL](https://github.com/gheber/kenzo/blob/master/misc/SBCL.png)
 
 

@@ -20,7 +20,7 @@ To load "kenzo":
 *** Kenzo-Version 1.1.7 ***
 *
 ```
-For an excellent introduction into Common Lisp packages see [Packaging in Common Lisp, a tutorial](http://www-fourier.ujf-grenoble.fr/~sergerar/Papers/Packaging.pdf).
+If your command of Common Lisp packages is a little rusty, please review [Packaging in Common Lisp, a tutorial](http://www-fourier.ujf-grenoble.fr/~sergerar/Papers/Packaging.pdf).
 
 You can use a different Kenzo version, for example, via `RENAME-PACKAGE` or `USE-PACKAGE`:
 ```

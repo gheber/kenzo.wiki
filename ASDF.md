@@ -2,7 +2,7 @@ To load Kenzo as provided by this repo, make sure ASDF knowns where to find the 
 ```
   ~/.local/share/common-lisp/source/
 ```
-Then in your Lisp REPL, e.g., in ECL, type
+Then, in your Lisp REPL, e.g., in ECL, type
 ```
 (require :asdf)
 (require :kenzo)

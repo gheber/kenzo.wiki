@@ -20,7 +20,7 @@ To load "kenzo":
 *** Kenzo-Version 1.1.7 ***
 *
 ```
-If your command of Common Lisp packages is a little rusty, please review [Packaging in Common Lisp, a tutorial](http://www-fourier.ujf-grenoble.fr/~sergerar/Papers/Packaging.pdf).
+If your command of Common Lisp packages is a little rusty, please review [Packaging in Common Lisp, a tutorial](http://www-fourier.ujf-grenoble.fr/~sergerar/Papers/Packaging.pdf). A Jupyter notebook version can be found on [GitHub](https://github.com/gheber/kenzo/tree/master/examples/pcl) or [online](https://sur-l-analysis-sit.us/) in `notebooks/pcl/Packages in Common Lisp.ipynb`.
 
 You can use a different Kenzo version, for example, via `RENAME-PACKAGE` or `USE-PACKAGE`:
 ```

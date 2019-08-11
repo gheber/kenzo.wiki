@@ -1,6 +1,6 @@
 This a list of abbreviations used throughout the code in the names of constants, functions, macros, and variable.
 
-`<dl>
+<dl>
 
   <dt>ABAR</dt>
   <dd>Algebraic-BAR</dd>
@@ -83,4 +83,4 @@ This a list of abbreviations used throughout the code in the names of constants,
   <dt>TRGT</dt>
   <dd>TaRGeT</dd>
 
-</dl>`
+</dl>

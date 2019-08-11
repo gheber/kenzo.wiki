@@ -9,5 +9,5 @@ To launch a vanilla Common Lisp REPL select `New -> SBCL Lisp`:
 
 The result should look like this:
 ![SBCL](https://github.com/gheber/kenzo/blob/master/misc/SBCL.png)
-
+You can then evaluate Lisp expressions as you would in the SBCL REPL. Check out the [`cl-jupyter` documentation](https://github.com/fredokun/cl-jupyter/blob/master/about-cl-jupyter.pdf) for a nice introduction.
 
